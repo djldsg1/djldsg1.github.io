@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>页面不存在 · 帧间</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100svh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 32px;
+      background: radial-gradient(ellipse at 70% 30%, rgba(228, 170, 104, .12), transparent 45%), #0c0b09;
+      color: #f2ede3;
+      font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    main { max-width: 480px; }
+    .num {
+      color: #e4aa68;
+      font-family: "Times New Roman", serif;
+      font-size: clamp(5rem, 18vw, 10rem);
+      line-height: .8;
+      letter-spacing: -.06em;
+    }
+    h1 {
+      margin: 30px 0 12px;
+      font-family: "Songti SC", "SimSun", serif;
+      font-size: 2rem;
+      font-weight: 500;
+    }
+    p { margin: 0 0 26px; color: rgba(242, 237, 227, .56); font-size: 13px; line-height: 1.8; }
+    a {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 18px;
+      border: 1px solid rgba(242, 237, 227, .28);
+      color: #f2ede3;
+      font-size: 11px;
+      letter-spacing: .1em;
+      text-decoration: none;
+      transition: .3s ease;
+    }
+    a:hover { border-color: #e4aa68; background: #e4aa68; color: #0c0b09; }
+    span { color: #e4aa68; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="num">404</div>
+    <h1>这一帧，没有找到。</h1>
+    <p>你访问的页面可能已经移动，或者链接不完整。回到作品集，继续看另外四支短片。</p>
+    <a href="/">返回作品集 <span>↗</span></a>
+  </main>
+</body>
+</html>
